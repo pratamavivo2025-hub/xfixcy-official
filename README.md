@@ -20,3 +20,6 @@ Open `index.html` in a browser, or run `npx serve .` (module scripts work best o
 - Images: replace the Unsplash URLs in `<img src>`; keep `alt` text meaningful.
 - Colors/fonts: change variables at the top of `style.css`.
 - Q-AI link: the "Explore Q-AI" button in `#projects`.
+
+## Images
+All photos are from Pexels (free to use) and are fresh, none shared with the Q-AI site. To swap one, replace its `src` in `index.html`. If an image fails to load, the block falls back to a grid placeholder automatically.

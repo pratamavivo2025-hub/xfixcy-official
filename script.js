@@ -3,7 +3,7 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine=matchMedia('(pointer:fine)').matches;
 $('#yr').textContent=new Date().getFullYear();
 // image loading states
-$$('.ph img').forEach(i=>{const done=()=>i.parentElement.classList.add('ok');i.complete?done():(i.addEventListener('load',done),i.addEventListener('error',done))});
+$$('.ph img').forEach(i=>{const done=()=>i.parentElement.classList.add('ok');const fail=()=>i.parentElement.classList.add('fail');i.complete?(i.naturalWidth?done():fail()):(i.addEventListener('load',done),i.addEventListener('error',fail))});
 // nav indicator
 const ind=$('#ind'),links=$$('#links a');
 const moveInd=a=>{if(!a)return;ind.style.width=a.offsetWidth+'px';ind.style.transform=`translateX(${a.offsetLeft}px)`};

@@ -45,6 +45,10 @@ section{position:relative;padding:clamp(5rem,12vw,10rem) clamp(1.2rem,5vw,4rem)}
 .scroll{position:absolute;right:1.2rem;top:50%;writing-mode:vertical-rl}
 @media(max-width:760px){.hero-img{grid-column:3/-1;grid-row:1/2;min-height:32vh}.hl{grid-row:2}.hero-foot{flex-direction:column;align-items:flex-start}.it{padding-left:0}.scroll{display:none}.tl{grid-column:1/-1}}
 /* placeholders / skeleton */
+.hero-img img,.a-img img{filter:saturate(.55) contrast(1.1)}.gs img,.vm-bg img{filter:grayscale(1) contrast(1.2)}
+.ph.fail{animation:none;background:repeating-linear-gradient(90deg,var(--ln) 0 1px,transparent 1px 48px),var(--gr)}.ph.fail img{display:none}
+.r{position:relative;overflow:hidden}.r>*{position:relative;z-index:1}.r-img{position:absolute!important;inset:0 0 0 45%;z-index:0!important;opacity:.45}.r.big:hover .r-img{opacity:.2}
+.strip{height:clamp(90px,14vw,180px);padding:0}.strip img{opacity:.55}
 .ph{background:linear-gradient(100deg,var(--gr) 30%,#252b27 50%,var(--gr) 70%);background-size:200% 100%;animation:sh 1.4s linear infinite;overflow:hidden}.ph.ok{animation:none}
 @keyframes sh{to{background-position:-200% 0}}
 /* about */
